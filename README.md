@@ -71,7 +71,7 @@ Menggabungkan rekayasa perangkat lunak web modern (*React, Next.js, Node.js, Lar
 
 ### 🌐 Portofolio Web, Korporasi & Layanan Publik
 
-<details>
+<details open>
 <summary><b>🏢 Corporate & Mining Web Platforms (Laravel 13 + Filament 5)</b></summary>
 <br />
 
@@ -84,7 +84,7 @@ Menggabungkan rekayasa perangkat lunak web modern (*React, Next.js, Node.js, Lar
 
 </details>
 
-<details>
+<details open>
 <summary><b>🛍️ E-Commerce, Layanan Publik & Web Utilities</b></summary>
 <br />
 
