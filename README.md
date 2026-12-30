@@ -1,25 +1,25 @@
-# Hi 👋, Saya Takhiyuddin
+# Hi 👋, I'm Takhiyuddin
 
-<h3 align="left">Full-Stack Software Engineer & iOS Developer — Membangun Solusi Digital untuk Industri Skala Enterprise</h3>
+<h3 align="left">Full-Stack Software Engineer & iOS Developer — Building Digital Solutions for Enterprise-Scale Industries</h3>
 
-Saya adalah seorang **Full-Stack Software Engineer** dan **iOS Developer** yang berfokus memecahkan tantangan operasional kompleks di industri skala besar (*Enterprise*). Spesialisasi utama saya adalah mendigitalisasi sektor berisiko tinggi seperti **Pertambangan (Underground & Open-Pit)**, **Minyak & Gas (Migas)**, **Manufaktur**, dan **Rantai Pasok Alat Berat**.
+I am a **Full-Stack Software Engineer** and **iOS Developer** focused on solving complex operational challenges across enterprise-scale industries. My primary specialization is digitizing high-risk sectors including **Mining (Underground & Open-Pit)**, **Oil & Gas**, **Manufacturing**, and **Heavy Equipment Supply Chains**.
 
-Menggabungkan rekayasa perangkat lunak web modern (*React, Next.js, Node.js, Laravel*) dan pengembangan native *Apple Ecosystem (SwiftUI, CoreBluetooth, MapKit)*, saya merancang sistem berkeandalan tinggi (*high reliability*) yang menjembatani data lapangan *real-time* dengan dasbor pengambilan keputusan eksekutif.
-
----
-
-### 👨‍💻 Tentang Saya
-
-- 🔭 **Fokus Pengembangan:** Sistem Operasi Tambang (*ROC / Command Center*), GIS Spasial 2D/3D, Aplikasi iOS *Enterprise*, Platform E-Commerce B2B, CMS Korporasi, serta Telemetri IoT & Otomotif.
-- 💡 **Filosofi Desain:** Mengubah kompleksitas data industri menjadi antarmuka *Light Mode* yang bersih, presisi, dan bebas distraksi—dirancang agar tetap nyaman dibaca di ruang kontrol maupun di lapangan operasional.
-- ⚙️ **Keahlian Teknis:** Arsitektur **MVVM & Clean Architecture**, *Real-time Telemetry* (**SSE / WebSocket**), *Spatial Mapping* (**WebGL2 / Leaflet / MapKit**), keamanan *Enterprise* (**RBAC, WebAuthn, TOTP 2FA, SHA-256 Audit Log**), serta kapabilitas **Offline-First PWA** untuk area *blank spot*.
-- 🌱 **Sedang Mendalami:** Arsitektur sistem terdistribusi *on-premise & cloud*, optimasi visualisasi spasial 3D/CAD di browser, dan integrasi protokol keselamatan industri (*ISA-18.2, SMKP Minerba, SPARING*).
+Combining modern web engineering (*React, Next.js, Node.js, Laravel*) with native *Apple Ecosystem* development (*SwiftUI, CoreBluetooth, MapKit*), I architect high-reliability systems that bridge real-time field data with executive decision-making dashboards.
 
 ---
 
-### 🛠️ Tech Stack & Alat Pengembangan
+### 👨‍💻 About Me
 
-| Kategori Spesialisasi | Teknologi, Framework & Alat |
+- 🔭 **Development Focus:** Mine Operations Systems (*ROC / Command Center*), 2D/3D Spatial GIS, Enterprise iOS Applications, B2B E-Commerce Platforms, Corporate CMS, and IoT & Automotive Telemetry.
+- 💡 **Design Philosophy:** Transforming industrial data complexity into clean, precise, distraction-free *Light Mode* interfaces—engineered for effortless readability both in control rooms and out in the field.
+- ⚙️ **Technical Expertise:** **MVVM & Clean Architecture**, *Real-time Telemetry* (**SSE / WebSocket**), *Spatial Mapping* (**WebGL2 / Leaflet / MapKit**), Enterprise Security (**RBAC, WebAuthn, TOTP 2FA, SHA-256 Audit Logs**), and **Offline-First PWA** capabilities for low-connectivity (*blank spot*) zones.
+- 🌱 **Currently Exploring:** On-premise & cloud distributed system architectures, browser-based 3D/CAD spatial visualization optimization, and industrial safety protocol integrations (*ISA-18.2, SMKP Minerba, SPARING*).
+
+---
+
+### 🛠️ Tech Stack & Development Tools
+
+| Specialization Category | Technologies, Frameworks & Tools |
 | :--- | :--- |
 | **🌐 Frontend & UI Engineering** | <img src="https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React 19" /> <img src="https://img.shields.io/badge/Next.js_15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js 15" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Tailwind_CSS_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" /> <img src="https://img.shields.io/badge/Alpine.js-2D3441?style=for-the-badge&logo=alpinedotjs&logoColor=77C1D2" alt="Alpine.js" /> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" alt="Framer Motion" /> <img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black" alt="GSAP" /> <img src="https://img.shields.io/badge/Zustand_%26_Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zustand & Zod" /> |
 | **⚙️ Backend, CMS & Database** | <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" alt="Hono" /> <img src="https://img.shields.io/badge/Laravel_13-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel 13" /> <img src="https://img.shields.io/badge/Filament_5-FBBF24?style=for-the-badge&logo=laravel&logoColor=black" alt="Filament 5" /> <img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite WAL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" /> |
@@ -29,97 +29,97 @@ Menggabungkan rekayasa perangkat lunak web modern (*React, Next.js, Node.js, Lar
 
 ---
 
-### 🚀 Proyek Sorotan (Enterprise & Industrial Solutions)
+### 🚀 Featured Projects (Enterprise & Industrial Solutions)
 
-> Sistem inti yang dirancang untuk menjawab tantangan nyata operasional pertambangan bawah tanah, tambang terbuka, keselamatan kerja (HSE), dan rantai pasok industri berat:
+> Core systems engineered to address real-world operational challenges across underground mining, open-pit operations, Health, Safety & Environment (HSE), and heavy industrial supply chains:
 
 #### ⛏️ **MineOperations (Grasberg Block Cave) — Underground Mine Ops Dashboard** `v2.0`
 **Stack:** `Node.js (SQLite WAL)` · `React + TypeScript` · `SSE Telemetry` · `WebGL / CAD Engine` · `PWA & WebAuthn`
-- **Pusat Kendali Real-Time:** Memantau tonase ekstraksi (*Ore, Cu, Au, Ag*), status *drawpoint*, lini masa *shift*, keterlibatan armada alat berat, hingga penempatan pekerja bawah tanah secara langsung melalui *Server-Sent Events (SSE)*.
-- **7-Division Enterprise Hub:** Orkestrasi lintas divisi mencakup **CMMS/LOTO**, pengadaan **SCM**, verifikasi medis/KIMPER **HR**, *batch smelter*, dan proyeksi pendapatan komersial.
-- **Keamanan & Keselamatan Industri:** Dilengkapi **RBAC**, **TOTP 2FA**, login biometrik **WebAuthn**, *SHA-256 tamper-evident audit log*, manajemen alarm **ISA-18.2**, *Ventilation-on-Demand (VOD)*, TARP, dan kepatuhan **KLHK SPARING**.
+- **Real-Time Command Center:** Monitors extraction tonnage (*Ore, Cu, Au, Ag*), *drawpoint* status, shift timelines, heavy equipment fleet utilization, and underground personnel deployment live via *Server-Sent Events (SSE)*.
+- **7-Division Enterprise Hub:** Cross-divisional orchestration spanning **CMMS/LOTO**, **SCM** procurement, **HR** medical/KIMPER verification, *smelter batches*, and commercial revenue forecasting.
+- **Enterprise Security & Industrial Safety:** Equipped with **RBAC**, **TOTP 2FA**, biometric **WebAuthn** login, *SHA-256 tamper-evident audit logs*, **ISA-18.2** alarm management, *Ventilation-on-Demand (VOD)*, TARP, and **KLHK SPARING** environmental compliance.
 
 #### 🗺️ **Underground Mine Ops — Multi-Level Spatial & Decline Planner** `v1.0`
 **Stack:** `React 19` · `TypeScript` · `Tailwind CSS v4` · `Hono` · `Leaflet & WebGL2`
-- **GIS Spasial & Penampang Vertikal:** Pemetaan interaktif lintas level (*Undercut, Extraction, Haulage, Ventilation*) dengan integrasi basemap satelit Leaflet dan mesh topografi 3D WebGL2.
-- **Dual-Mode Field & Planning:** Satu basis kode adaptif untuk *split-view* perencanaan 2D/3D di desktop serta PWA *Offline-First* di tablet/mobile lapangan.
-- **Layer Operasional & Koordinat Presisi:** Toggle lapisan *Wet Muck*, alarm ISA-18.2, posisi armada LHD/Rail/LOTO, sensor mikroseismik, *refuge chamber*, pencarian **Lat/Lng, UTM 53S, & Mine Grid**, serta perbandingan geser *T-1 vs. LIVE*.
+- **Spatial GIS & Vertical Cross-Sections:** Interactive multi-level mapping (*Undercut, Extraction, Haulage, Ventilation*) integrating Leaflet satellite basemaps with WebGL2 3D topography meshes.
+- **Dual-Mode Field & Planning:** A single adaptive codebase delivering desktop 2D/3D *split-view* planning alongside an *Offline-First* PWA for field tablets and mobile devices.
+- **Operational Layers & Precision Coordinates:** Toggleable layers for *Wet Muck*, ISA-18.2 alarms, LHD/Rail/LOTO fleet positions, microseismic sensors, and *refuge chambers*, complete with **Lat/Lng, UTM 53S, & Mine Grid** coordinate search and *T-1 vs. LIVE* swipe comparison.
 
 #### 🏗️ **TataBumi — Mining Operations ERP (iOS)** `v5.4.2`
 **Stack:** `SwiftUI` · `Combine (MVVM)` · `Swift Charts` · `MapKit`
-- ERP pertambangan modular berbasis *Router-View* untuk pemantauan produksi *Pit-to-Port* (target vs. aktual harian).
-- Pelacakan aset alat berat berbasis *Geotagging MapKit* dengan *annotation clustering* (>1.000 titik), *streaming* sensor IoT via WebSocket, dan kontrol akses multi-peran (**RBAC**).
+- Modular *Router-View* mining ERP for *Pit-to-Port* production monitoring (daily target vs. actual).
+- *MapKit Geotagging* heavy equipment asset tracking with *annotation clustering* (>1,000 points), WebSocket IoT sensor streaming, and multi-role access control (**RBAC**).
 
 #### 🛒 **Pasok Tambang Nusantara — B2B & Retail Mining Supply E-Commerce** `v1.0`
 **Stack:** `Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS v4` · `Zustand & Zod` · `Radix UI`
-- Platform e-commerce B2B & ritel untuk suku cadang alat berat, APD, dan kebutuhan operasional tambang dengan pencocokan *part-number* OEM/Aftermarket serta skema pengadaan korporasi **NET 30** & **e-Faktur PPN 11%**.
-- Katalog interaktif dengan filter multi-faset (kategori, merek, model unit, grade, histogram harga), perbandingan suku cadang (*side-by-side*), paket servis, hingga pelacakan kargo ke *mine site*.
+- B2B and retail e-commerce platform for heavy equipment spare parts, PPE, and mining operational supplies featuring OEM/Aftermarket *part-number* matching and corporate procurement workflows (**NET 30** terms & **11% VAT e-Faktur**).
+- Interactive catalog with multi-faceted filtering (category, brand, unit model, grade, price histogram), *side-by-side* part comparison, maintenance service kits, and cargo tracking straight to the *mine site*.
 
 ---
 
-### 📱 Ekosistem Aplikasi Industri & IoT Lainnya
+### 📱 Other Industrial & IoT Applications
 
-| Proyek | Versi | Stack Utama | Ringkasan Solusi |
+| Project | Version | Core Stack | Solution Summary |
 | :--- | :---: | :--- | :--- |
-| **🍃 Nirwana — Environmental & ESG Analytics** | `v4.0` | `SwiftUI` `Swift Charts` `CoreLocation` | Portal *Dual-Role* pelaporan limbah B3, pemantauan kualitas air *settling pond* (pH/TSS), *Hazard Alerts*, dan ekspor laporan ESG ke PDF. |
-| **⛽ KendaliBBM — Fuel Monitoring System** | `v3.0` | `SwiftUI` `Combine` `Rule-Engine` | Digitalisasi distribusi solar ke alat berat dengan QR/Barcode, *Live Circular Gauge*, dan deteksi anomali *Burn Rate* untuk pencegahan *fraud*. |
-| **🛡️ SentriSpace — Confined Space Monitor** | `v2.0` | `SwiftUI` `Live Timers` `Haptics` | Aplikasi HSE *mission-critical* untuk *Hole Watcher*: PTW digital, *Native SwiftUI Timer*, log gas (O2, H2S, LEL), dan alarm evakuasi otomatis. |
-| **🔄 Estafet — Digital Shift Handover** | `v1.0` | `SwiftUI` `CoreData` `State Mgmt` | Sistem serah terima *shift* 24/7 dengan *Acknowledgment Workflow* ber-PIN, status mesin (*Normal/Warning/Breakdown*), dan dasbor Foreman. |
-| **🏍️ MonarchMap — ECU Tuning & Telemetry** | `v1.0` | `SwiftUI` `CoreBluetooth` `Swift Charts` | Aplikasi tuning ECU sepeda motor *real-time* via BLE, *Binary Hex Parsing*, *Live Tracing* matriks *Fuel & Ignition*, dan generator laporan PDF. |
+| **🍃 Nirwana — Environmental & ESG Analytics** | `v4.0` | `SwiftUI` `Swift Charts` `CoreLocation` | *Dual-Role* portal for hazardous waste (B3) reporting, *settling pond* water quality monitoring (pH/TSS), *Hazard Alerts*, and PDF ESG report exports. |
+| **⛽ KendaliBBM — Fuel Monitoring System** | `v3.0` | `SwiftUI` `Combine` `Rule-Engine` | Digitizes diesel fuel distribution to heavy equipment via QR/Barcodes, *Live Circular Gauges*, and *Burn Rate* anomaly detection for fraud prevention. |
+| **🛡️ SentriSpace — Confined Space Monitor** | `v2.0` | `SwiftUI` `Live Timers` `Haptics` | *Mission-critical* HSE app for *Hole Watchers*: digital PTW, *Native SwiftUI Timers*, atmospheric gas logging (O2, H2S, LEL), and automated evacuation alarms. |
+| **🔄 Estafet — Digital Shift Handover** | `v1.0` | `SwiftUI` `CoreData` `State Mgmt` | 24/7 shift handover system featuring PIN-verified *Acknowledgment Workflows*, equipment status tracking (*Normal/Warning/Breakdown*), and a Foreman dashboard. |
+| **🏍️ MonarchMap — ECU Tuning & Telemetry** | `v1.0` | `SwiftUI` `CoreBluetooth` `Swift Charts` | Real-time motorcycle ECU tuning app over BLE with *Binary Hex Parsing*, *Live Tracing* for *Fuel & Ignition* maps, and automated PDF report generation. |
 
 ---
 
-### 🌐 Portofolio Web, Korporasi & Layanan Publik
+### 🌐 Web, Corporate & Public Service Portfolio
 
 <details open>
 <summary><b>🏢 Corporate & Mining Web Platforms (Laravel 13 + Filament 5)</b></summary>
 <br />
 
 - **PT Sagara Bumi Persada (`v1.0`)** — *Laravel 13, Filament 5, Tailwind CSS v4, Alpine.js, Swiper.js & GSAP*  
-  Website korporasi tambang dwibahasa (`ID`/`EN`) dengan 8 modul CMS Filament, filter komoditas (batu bara, nikel, bauksit, tembaga), serta penampil *SVG Blueprint* alat berat interaktif.
+  Bilingual (`ID`/`EN`) corporate mining website with 8 Filament CMS modules, commodity filters (coal, nickel, bauxite, copper), and an interactive heavy equipment *SVG Blueprint* viewer.
 - **DigdayaMahameru Mining (`v1.0`)** — *Laravel 13, Filament 5, Tailwind CSS v4, Alpine.js, GSAP ScrollTrigger*  
-  Portal kontraktor tambang dengan halaman kepatuhan SMKP Minerba & legalitas (IUJP, SIUPAL, ISO), API pelacakan pengiriman/proyek *real-time* (`/tracking/{code}`), dan meja pengajuan Tender/RFQ.
+  Mining contractor portal featuring SMKP Minerba compliance and licensing pages (IUJP, SIUPAL, ISO), a *real-time* shipment/project tracking API (`/tracking/{code}`), and a Tender/RFQ submission desk.
 - **Arthabumi Mining (`v1.0`)** — *Laravel 13, MySQL, Tailwind CSS v4, Alpine.js, Swiper.js*  
-  Platform suplai mineral & agregat dwibahasa dengan katalog spesifikasi teknis, pencarian global real-time (`/api/search`), pemutar video operasional 1080p, dan profil perusahaan siap cetak PDF.
+  Bilingual mineral & aggregate supply platform featuring technical specification catalogs, real-time global search (`/api/search`), a 1080p operational video player, and print-ready PDF company profiles.
 
 </details>
 
 <details open>
-<summary><b>🛍️ E-Commerce, Layanan Publik & Web Utilities</b></summary>
+<summary><b>🛍️ E-Commerce, Public Services & Web Utilities</b></summary>
 <br />
 
 - **GameRack (`v1.0`)** — *Laravel 13, MySQL, RAWG API, HeroUI & macOS UI*  
-  Platform katalog & *wishlist* game terintegrasi RAWG API dengan mesin translasi otomatis `ID`/`EN`, moderasi ulasan, dan analitik admin.
+  Game catalog & wishlist platform powered by the RAWG API with an automated `ID`/`EN` translation engine, review moderation, and admin analytics.
 - **AppleNation (`v1.0`)** — *SwiftUI, Combine, JSON Persistence*  
-  Aplikasi e-commerce ekosistem Apple bergaya *Glassmorphism* dengan *Dynamic Pricing* berdasarkan kapasitas penyimpanan dan sinkronisasi keranjang/pesanan lokal.
+  *Glassmorphism*-styled Apple ecosystem e-commerce app with *Dynamic Pricing* by storage capacity and local cart/order synchronization.
 - **BAZNAS Jateng (`v2.0`)** — *Laravel (MVC), Bootstrap 5, MySQL, Payment Gateway*  
-  Portal layanan publik manajemen Zakat, Infaq, dan Sedekah (ZIS) Provinsi Jawa Tengah dengan transparansi pelaporan *muzakki* dan pemetaan *mustahik*.
+  Public service portal for Zakat, Infaq, and Sedekah (ZIS) management in Central Java Province, featuring transparent *muzakki* reporting and *mustahik* distribution mapping.
 - **Jemputin (`v1.0`)** — *HTML/CSS/JS, Bootstrap 5, Chart.js, Leaflet.js*  
-  Platform ekonomi sirkular & jemput sampah daur ulang dengan kalkulator emisi CO2, peta direktori Bank Sampah interaktif, dan penukaran poin.
+  Circular economy & recyclable waste pickup platform with a CO2 emission calculator, interactive Waste Bank directory map, and reward point redemption.
 - **UniversalConverter (`v1.0`)** — *Next.js 14, TypeScript, Framer Motion, Canvas API*  
-  Konverter media multi-format berbasis *client-side* (tanpa unggah ke server) dengan antrean *batch* otomatis.
+  *Client-side* multi-format media converter (zero server uploads) with automated *batch* queuing.
 - **LegacyConverter (`v1.2`)** — *Next.js, Node.js (`zlib`), Server Actions*  
-  Utilitas *downgrade* berkas proyek Adobe Premiere Pro (`.prproj`) CC 2025 ke versi lama melalui manipulasi biner GZIP/XML di server.
+  Utility to *downgrade* Adobe Premiere Pro (`.prproj`) CC 2025 project files to older versions via server-side GZIP/XML binary manipulation.
 - **KompresinDONG (`v1.0`)** — *React, Web Workers, Tailwind CSS*  
-  Kompresor gambar massal (*privacy-first*) di browser menggunakan *Web Workers* agar *Main UI Thread* tetap mulus.
+  *Privacy-first* bulk image compressor in the browser powered by *Web Workers* to keep the *Main UI Thread* smooth and responsive.
 - **Keeptik (`v2.1`)** — *Next.js Server Actions, REST API*  
-  Pengunduh video TikTok bebas *watermark*, ekstraktor audio MP3, dan *grid renderer* khusus konten *slideshow*.
+  Watermark-free TikTok video downloader, MP3 audio extractor, and dedicated *grid renderer* for *slideshow* content.
 
 </details>
 
 ---
 
-### 📈 Apa yang Membuat Solusi Saya Berbeda?
+### 📈 What Sets My Solutions Apart?
 
-1. **Field-Ready Industrial UX:** Pekerja lapangan dan operator ruang kontrol membutuhkan kejelasan instan. Saya menerapkan hierarki visual *Light Mode* yang tajam, tipografi tabular untuk angka metrik, dan kontrol ergonomi yang minim kesalahan input.
-2. **End-to-End Cross-Platform Engineering:** Tidak hanya membangun tampilan, tetapi merancang keseluruhan alur—mulai dari skema basis data, *streaming* telemetri SSE/WebSocket, *parsing* protokol BLE perangkat keras, hingga keamanan RBAC & audit log.
-3. **Performance & Offline-First Mindset:** Mengutamakan keandalan di area operasi terpencil melalui *PWA Service Worker*, *Web Workers*, *GPU-composited animations*, dan manajemen *state* yang bebas *memory leak*.
+1. **Field-Ready Industrial UX:** Field personnel and control room operators demand instant clarity. I implement crisp *Light Mode* visual hierarchies, tabular numerals for metric data, and ergonomic controls designed to minimize input errors.
+2. **End-to-End Cross-Platform Engineering:** Beyond crafting interfaces, I architect the complete pipeline—from database schemas and SSE/WebSocket telemetry streaming to hardware BLE protocol parsing, RBAC security, and audit logging.
+3. **Performance & Offline-First Mindset:** Prioritizing reliability in remote operational areas through *PWA Service Workers*, *Web Workers*, *GPU-composited animations*, and memory-leak-free state management.
 
 ---
 
-### 📫 Mari Terhubung!
+### 📫 Let's Connect!
 
-Terbuka untuk diskusi terkait rekayasa sistem *Enterprise*, pengembangan *Full-Stack Web & iOS*, digitalisasi operasional tambang, maupun peluang kolaborasi profesional.
+Open to discussions on enterprise system engineering, *Full-Stack Web & iOS* development, mining operations digitization, and professional collaboration opportunities.
 
 <p align="left">
   <a href="https://github.com/takhiyuddin">
@@ -128,10 +128,10 @@ Terbuka untuk diskusi terkait rekayasa sistem *Enterprise*, pengembangan *Full-S
   <a href="https://www.instagram.com/tqydns/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="mailto:email-anda@domain.com">
-    <img src="https://img.shields.io/badge/Hubungi_Saya-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:your-email@domain.com">
+    <img src="https://img.shields.io/badge/Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/username-linkedin-anda">
+  <a href="https://linkedin.com/in/your-linkedin-username">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
